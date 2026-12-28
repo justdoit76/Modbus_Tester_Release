@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modbus Tester - TCP/RTU Diagnostic Tool for Windows & Android</title>
+<meta name="description" content="Free Modbus TCP and Serial RTU tester. Master and slave, frame hex log, timeout/exception/CRC verdicts, CSV export. Find out whether your side is not sending, or the other device is not responding.">
+<style>
+  :root { --navy:#12263a; --teal:#0e7c7b; --bg:#f4f6f8; --card:#ffffff; --text:#1c2b36; --muted:#5a6b76; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI", -apple-system, "Malgun Gothic", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { background:linear-gradient(135deg, var(--navy), #1b3a57); color:#fff; padding:56px 20px 48px; text-align:center; }
+  header h1 { font-size:2.2rem; margin-bottom:10px; }
+  header p { color:#c7d5df; max-width:640px; margin:0 auto 26px; }
+  .btn { display:inline-block; background:var(--teal); color:#fff; text-decoration:none; padding:13px 30px; border-radius:8px; font-weight:600; font-size:1.05rem; }
+  .btn:hover { background:#0a6564; }
+  .sub { display:block; margin-top:12px; font-size:.85rem; color:#9fb4c3; }
+  main { max-width:860px; margin:0 auto; padding:36px 20px 20px; }
+  section { background:var(--card); border-radius:12px; padding:26px 28px; margin-bottom:20px; box-shadow:0 1px 4px rgba(18,38,58,.07); }
+  h2 { font-size:1.25rem; color:var(--navy); margin-bottom:14px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:7px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .grid div { background:var(--bg); border-radius:10px; padding:16px 18px; }
+  .grid h3 { font-size:1rem; color:var(--teal); margin-bottom:6px; }
+  .grid p { font-size:.92rem; color:var(--muted); }
+  code { background:#e8edf0; padding:1px 6px; border-radius:4px; font-size:.9em; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:10px 20px 40px; }
+  .ko { color:var(--muted); font-size:.92rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Modbus Tester</h1>
+  <p>Is your side not sending, or is the other device not responding?<br>
+  A free diagnostic tool for Modbus TCP and Serial RTU communication.</p>
+  <a class="btn" href="https://github.com/justdoit76/Modbus_Tester_Release/latest">Download for Windows</a>
+  <span class="sub">Free · No installation · Just unzip and run</span>
+</header>
+<main>
+  <section>
+    <h2>Features</h2>
+    <div class="grid">
+      <div><h3>TCP &amp; Serial RTU</h3><p>Both transports in one tool. Master (client) and slave (server) modes for each.</p></div>
+      <div><h3>Function codes</h3><p>FC01, 02, 03, 04, 05, 06, 16 with periodic polling.</p></div>
+      <div><h3>Frame hex log</h3><p>Every request and response recorded in hex, with timestamps and response times.</p></div>
+      <div><h3>Clear verdicts</h3><p>OK, exception response, CRC error, or timeout — see exactly where communication breaks.</p></div>
+      <div><h3>CSV export</h3><p>Export the log and share it with the other vendor as evidence.</p></div>
+      <div><h3>Korean / English</h3><p>Light and dark themes included.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>How to run</h2>
+    <ul>
+      <li>Download the zip from the release page and extract it.</li>
+      <li>Run <code>modbus_tester.exe</code> inside the folder. Keep the whole folder together.</li>
+      <li>If Windows SmartScreen warns, click <strong>More info &gt; Run anyway</strong>. The program is distributed without a code-signing certificate.</li>
+      <li>If it does not start, install the <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C++ Redistributable</a>.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Quick test</h2>
+    <ul>
+      <li><strong>One PC:</strong> run two instances — one as slave, the other as master connecting to <code>127.0.0.1</code>.</li>
+      <li><strong>Real device:</strong> enter the device IP and port (TCP), or match COM port and serial settings (RTU).</li>
+      <li><strong>Another PC:</strong> you may need to allow the program in Windows Firewall.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>한국어 안내</h2>
+    <p class="ko">타사 장비와의 Modbus 통신에서 책임 소재를 가리기 위한 무료 진단 도구입니다. TCP와 시리얼 RTU, 마스터와 슬레이브를 모두 지원하고, 프레임 Hex 로그와 타임아웃/예외/CRC 판정, CSV 내보내기를 제공합니다. 위 다운로드 버튼에서 zip을 받아 압축을 풀고 실행하세요.</p>
+  </section>
+</main>
+<footer>Modbus Tester · Built with Flutter · For diagnostics — check safety before controlling real equipment.</footer>
+</body>
+</html>
